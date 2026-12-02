@@ -1,0 +1,11 @@
+# Updates for the pinned GitHub Actions in .github/workflows (pinned to commits, so they change
+# only through a pull request reviewed here).
+version: 2
+updates:
+- package-ecosystem: github-actions
+  directory: "/"
+  schedule:
+    interval: weekly
+  groups:
+    actions:
+      patterns: ["*"]
